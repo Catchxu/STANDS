@@ -1,4 +1,4 @@
-# Detecting and dissecting anomalous anatomic regions in spatial transcriptomics with STANDS
+# Detecting anomalous anatomic regions in spatial transcriptomics with STANDS
 We introduce <b>S</b>patial <b>T</b>ranscriptomics <b>AN</b>omaly <b>D</b>etection and <b>S</b>ubtyping (<b>STANDS</b>), an innovative computational method capable of integrating multimodal information, e.g., spatial gene expression, histology image and single cell gene expression, to not only delineate anomalous tissue regions but also reveal their compositional heterogeneities across multi-sample spatial transcriptomics (ST) data.
 <br/>
 <div align=center>
